@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="陳沛羽的個人電子名片">
+  <title>陳沛羽 | Personal Card</title>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <a class="brand" href="#hero" aria-label="Back to top">
+      <span class="brand-mark">P</span>
+      <span data-i18n="brand">沛羽的電子名片</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#about" data-i18n="navAbout">關於</a>
+      <a href="#story" data-i18n="navStory">事蹟</a>
+      <a href="#contact" data-i18n="navContact">聯絡</a>
+    </nav>
+
+    <div class="actions" aria-label="Display controls">
+      <button class="icon-button" id="themeToggle" type="button" aria-label="切換深淺色主題">
+        <span class="sun">☀</span>
+        <span class="moon">☾</span>
+      </button>
+      <button class="language-toggle" id="languageToggle" type="button" aria-label="Switch language">
+        <span data-lang-label>EN</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="hero">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="eyebrow">ENTP / 牡羊座 / 朋友收集家</p>
+        <h1 data-i18n="heroTitle">陳沛羽</h1>
+        <p class="hero-subtitle" data-i18n="heroSubtitle">目標是和所有可愛人類交朋友！</p>
+        <div class="hero-buttons">
+          <a class="primary-button" href="#contact" data-i18n="ctaContact">一起聊天</a>
+          <a class="secondary-button" href="#story" data-i18n="ctaExplore">看看戰績</a>
+        </div>
+      </div>
+
+      <div class="hero-stage" aria-label="Animated profile visual">
+        <div class="profile-device">
+          <div class="device-glow"></div>
+          <div class="portrait">
+            <div class="portrait-ring"></div>
+            <div class="avatar-face">
+              <span class="eye left"></span>
+              <span class="eye right"></span>
+              <span class="smile"></span>
+            </div>
+            <div class="jojo-word word-one">ドドド</div>
+            <div class="jojo-word word-two">ゴゴゴ</div>
+          </div>
+          <div class="spec-grid">
+            <span data-i18n="specName">姓名：陳沛羽</span>
+            <span data-i18n="specMbti">MBTI：ENTP</span>
+            <span data-i18n="specZodiac">星座：牡羊座</span>
+            <span data-i18n="specMode">模式：高速社交</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Animated interests">
+      <div class="ticker-track">
+        <span data-i18n="ticker1">長笛練習中</span>
+        <span data-i18n="ticker2">小說補給站</span>
+        <span data-i18n="ticker3">動漫雷達開啟</span>
+        <span data-i18n="ticker4">可愛人類歡迎靠近</span>
+        <span data-i18n="ticker1">長笛練習中</span>
+        <span data-i18n="ticker2">小說補給站</span>
+        <span data-i18n="ticker3">動漫雷達開啟</span>
+        <span data-i18n="ticker4">可愛人類歡迎靠近</span>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="aboutEyebrow">About me</p>
+        <h2 data-i18n="aboutTitle">像一台亮到會發光的小型雷達。</h2>
+      </div>
+
+      <div class="about-layout">
+        <article class="glass-panel intro-panel">
+          <h3 data-i18n="introTitle">自我介紹</h3>
+          <p data-i18n="introText">
+            陳沛羽是一位正在把生活過成冒險章節的人。擅長把普通對話變成辯論，把初次見面變成朋友，把空白行程變成小說、動漫與長笛聲交錯的奇妙下午。
+          </p>
+        </article>
+
+        <div class="trait-grid">
+          <article class="trait-card">
+            <span class="trait-icon">♬</span>
+            <h3 data-i18n="fluteTitle">吹長笛</h3>
+            <p data-i18n="fluteText">喜歡清亮、有呼吸感的旋律，夢想在校園角落吹出自己的登場 BGM。</p>
+          </article>
+          <article class="trait-card">
+            <span class="trait-icon">✦</span>
+            <h3 data-i18n="novelTitle">看小說</h3>
+            <p data-i18n="novelText">偏好奇幻、推理和角色很會講話的故事，書籤永遠不夠用。</p>
+          </article>
+          <article class="trait-card">
+            <span class="trait-icon">爆</span>
+            <h3 data-i18n="animeTitle">看動漫</h3>
+            <p data-i18n="animeText">熱愛中二、熱血、奇妙姿勢與突然變強的瞬間，JOJO 能量常駐。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section story" id="story">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="storyEyebrow">Achievements</p>
+        <h2 data-i18n="storyTitle">人生履歷，目前正在高速更新。</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item">
+          <span class="timeline-year">2026</span>
+          <div>
+            <h3 data-i18n="achievement1Title">考上北醫藥學系</h3>
+            <p data-i18n="achievement1Text">以穩定輸出與好奇心穿越考試迷霧，正式解鎖藥學系新地圖。</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <span class="timeline-year">6Y</span>
+          <div>
+            <h3 data-i18n="achievement2Title">國高中六年全勤</h3>
+            <p data-i18n="achievement2Text">持續登入 2190 天等級的毅力，連鬧鐘都想頒獎。</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <span class="timeline-year">∞</span>
+          <div>
+            <h3 data-i18n="achievement3Title">社交雷達常開</h3>
+            <p data-i18n="achievement3Text">可以從一個動漫梗聊到人生哲學，再順手交換 IG。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="contact-card">
+        <div>
+          <p class="eyebrow" data-i18n="contactEyebrow">Contact</p>
+          <h2 data-i18n="contactTitle">把朋友申請送過來吧。</h2>
+          <p data-i18n="contactText">歡迎聊小說、動漫、長笛、藥學系想像，或任何今天突然覺得很可愛的小事。</p>
+        </div>
+
+        <div class="contact-links">
+          <a href="https://www.instagram.com/sh210067" target="_blank" rel="noreferrer">
+            <span>IG</span>
+            <strong>@sh210067</strong>
+          </a>
+          <a href="mailto:peiyu.fake@example.com">
+            <span data-i18n="emailLabel">Email</span>
+            <strong>peiyu.fake@example.com</strong>
+          </a>
+          <a href="tel:+886912345678">
+            <span data-i18n="phoneLabel">Phone</span>
+            <strong>+886 912 345 678</strong>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
